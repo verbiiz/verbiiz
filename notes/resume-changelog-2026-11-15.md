@@ -2,7 +2,9 @@
 
 This log lists every date or title on `resume.md` that was corrected or confirmed in November 2026, so later applications can copy from a single place. It does not attach supporting documents. A fuller internal copy, with source references, is kept separately.
 
-Values below are what `resume.md` should now use. “Prior public line” is what the GitHub résumé (or, where noted, an older Osaka résumé) had said before this pass.
+**Later update (28 November 2026):** official public titles were adjusted again. quilter.ai is now *Research Engineer* (this log still records the prior *Lead Research Engineer* line). Vathys is now *Machine Learning Engineer* only (this log still records the 15 November dual-title line). See `notes/role-adjustments-2026-11-28.md`.
+
+Values below are what `resume.md` used after the 15 November 2026 pass. “Prior public line” is what the GitHub résumé (or, where noted, an older Osaka résumé) had said before that pass. For titles current after 28 November 2026, see `notes/role-adjustments-2026-11-28.md`.
 
 | Entry | Prior public line | Corrected / confirmed value | Source type | Confidence |
 |---|---|---|---|---|

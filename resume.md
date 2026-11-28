@@ -4,12 +4,13 @@
 [GitHub](https://github.com/verbiiz) • [LinkedIn](https://www.linkedin.com/in/dyllanm/) • dyllan@xlate.ai • dyllanmccreary@gmail.com
 
 A 15 November 2026 (Pacific Time) date-and-title correction log is in [`notes/resume-changelog-2026-11-15.md`](notes/resume-changelog-2026-11-15.md).
+A 28 November 2026 title adjustment (official quilter.ai and Vathys titles) is in [`notes/role-adjustments-2026-11-28.md`](notes/role-adjustments-2026-11-28.md).
 
 ## 🧠 Summary
 
 I build and back intelligent systems. Through xlate, I invest in AI and deep tech research, advise early-stage teams, and launch our own products, starting with xtunes, free royalty-free AI music for everyone.
 
-Before that, I was Lead Research Engineer at quilter.ai, where I trained a superhuman reinforcement learning agent that lays out circuit boards on GPU simulations running millions of layouts per minute. Earlier, I built ML infrastructure at Activeloop and Vathys, worked on an early LLM coding agent at Mindflow, and contributed to Google Brain's RigL sparse-training research.
+Before that, I was Research Engineer at quilter.ai, where I trained a superhuman reinforcement learning agent that lays out circuit boards on GPU simulations running millions of layouts per minute. Earlier, I built ML infrastructure at Activeloop and Vathys, worked on an early LLM coding agent at Mindflow, and contributed to Google Brain's RigL sparse-training research.
 
 I like taking hard research all the way to something people actually use.
 
@@ -48,7 +49,7 @@ https://xlate.ai
 
 ---
 
-### quilter.ai — Lead Research Engineer  
+### quilter.ai — Research Engineer  
 **May 2022 – Aug 2024**  
 https://quilter.ai  
 
@@ -88,10 +89,10 @@ Dates follow the official employment verification letter (31 March 2025). The le
 
 ---
 
-### Vathys AI — Machine Learning Engineer / Senior Machine Learning Engineer  
+### Vathys AI — Machine Learning Engineer  
 **March 2019 – March 2021**
 
-Went by both titles. Exact start and end days were not found.  
+Exact start and end days were not found.  
 
 - Designed multi-agent reinforcement learning for chip layout optimization  
 - Ran distributed training across **128+ GPUs**  
